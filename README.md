@@ -12,9 +12,6 @@
   <a href="https://gonzalomorenoc.es">
     <img src="https://img.shields.io/badge/Portfolio-gonzalomorenoc.es-0A0A0A?logo=vercel&style=flat-square" alt="Portfolio: gonzalomorenoc.es" />
   </a>
-  <a href="https://www.amazon.es/dp/B0H6SQT2VV">
-    <img src="https://img.shields.io/badge/Books-Amazon-FF9900?logo=amazon&logoColor=white&style=flat-square" alt="Books on Amazon" />
-  </a>
   <a href="mailto:gonzalomorenocominero@gmail.com">
     <img src="https://img.shields.io/badge/Email-contact-red?logo=gmail&style=flat-square" alt="Email contact" />
   </a>
@@ -105,45 +102,6 @@ Testing frameworks, proof-of-concepts, AI-powered testing tools, CI/CD utilities
 
 ---
 
-## 📚 Books
-
-<sub>Beyond code — I also write about testing and making sense of AI systems.</sub>
-
-<table>
-  <tr>
-    <td width="15%" align="center" valign="top">
-      <a href="https://www.amazon.es/dp/B0H6SQT2VV">
-        <img src="https://m.media-amazon.com/images/P/B0H6SQT2VV.01._SCLZZZZZZZ_.jpg" alt="Manual de QA para Sistemas de Inteligencia Artificial" width="110" />
-      </a>
-    </td>
-    <td width="35%" valign="top">
-      <b>Manual de QA para Sistemas de Inteligencia Artificial</b><br />
-      <sub>Testing de LLMs, RAG, chatbots, red teaming, guardrails y agentes. Para QA engineers, SDETs y devs que necesitan enviar IA fiable.</sub>
-      <br /><br />
-      <a href="https://www.amazon.es/dp/B0H6SQT2VV">
-        <img src="https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white&style=flat-square" alt="Ver en Amazon" />
-      </a>
-      <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8%20ES-Paperback-lightgrey?style=flat-square" alt="Español · Paperback" />
-    </td>
-    <td width="15%" align="center" valign="top">
-      <a href="https://www.amazon.es/dp/B0H7XWBQX3">
-        <img src="https://m.media-amazon.com/images/P/B0H7XWBQX3.01._SCLZZZZZZZ_.jpg" alt="Suena verdadero" width="110" />
-      </a>
-    </td>
-    <td width="35%" valign="top">
-      <b>Suena verdadero</b><br />
-      <sub>Cómo funciona la IA que ya usas —ChatGPT, Claude, Gemini y los agentes— y cuándo no deberías creerla. Divulgación para entender la IA sin postureo.</sub>
-      <br /><br />
-      <a href="https://www.amazon.es/dp/B0H7XWBQX3">
-        <img src="https://img.shields.io/badge/Amazon-FF9900?logo=amazon&logoColor=white&style=flat-square" alt="Ver en Amazon" />
-      </a>
-      <img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8%20ES-Paperback-lightgrey?style=flat-square" alt="Español · Paperback" />
-    </td>
-  </tr>
-</table>
-
----
-
 ## 📊 Stats
 
 <p align="center">
@@ -162,12 +120,9 @@ Testing frameworks, proof-of-concepts, AI-powered testing tools, CI/CD utilities
 
 ## 🤝 Let's Connect
 
-I write about QA, test automation, and testing AI systems. If my projects or my books are useful to you, a ⭐ on the repos and a **follow** here go a long way.
+I write about QA, test automation, and testing AI systems. If my projects are useful to you, a ⭐ on the repos and a **follow** here go a long way.
 
 <p align="center">
-  <a href="https://www.amazon.es/dp/B0H6SQT2VV">
-    <img src="https://img.shields.io/badge/%F0%9F%93%9A%20Read%20my%20books-Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Read my books on Amazon" />
-  </a>
   <a href="https://www.linkedin.com/in/gonzalomorenoc">
     <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
