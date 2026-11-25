@@ -23,9 +23,9 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/ISTQB-CTFL-orange?style=flat-square" alt="ISTQB Certified Tester Foundation Level" />
-  <img src="https://img.shields.io/badge/ISTQB-CT--TAS%20(Automation%20Specialist)-orange?style=flat-square" alt="ISTQB Test Automation Specialist" />
-  <img src="https://img.shields.io/badge/ISTQB-CT--MAT%20(Model--Based%20Testing)-orange?style=flat-square" alt="ISTQB Model-Based Testing" />
-  <img src="https://img.shields.io/badge/ISTQB-CT--GenAI%20(Generative%20AI%20Testing)-orange?style=flat-square" alt="ISTQB Generative AI Testing" />
+  <img src="https://img.shields.io/badge/ISTQB-CT--TAS%20(Test%20Automation%20Strategy)-orange?style=flat-square" alt="ISTQB Certified Tester Test Automation Strategy" />
+  <img src="https://img.shields.io/badge/ISTQB-CT--MAT%20(Mobile%20Application%20Testing)-orange?style=flat-square" alt="ISTQB Certified Tester Mobile Application Testing" />
+  <img src="https://img.shields.io/badge/ISTQB-CT--GenAI%20(Testing%20with%20Generative%20AI)-orange?style=flat-square" alt="ISTQB Certified Tester Testing with Generative AI" />
 </p>
 
 ---
@@ -65,7 +65,7 @@
 
 **Infrastructure & Cloud**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-3D444D?style=flat-square&logo=vercel&logoColor=white)
@@ -91,13 +91,13 @@ Testing frameworks, proof-of-concepts, AI-powered testing tools, CI/CD utilities
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **[GuardiaCore · equiguardia.com](https://www.equiguardia.com)** | Production healthtech PWA for managing medical on-call shifts in Spanish hospitals — **live in 10 hospitals with 100+ doctors**. Automatic assignment, weighted fairness, algorithmic transparency, and a shift-swap marketplace | `PWA` `JavaScript` `Supabase` `HealthTech` |
+| **[GuardiaCore · equiguardia.com](https://www.equiguardia.com)** | Production healthtech PWA for managing medical on-call and nursing shifts in Spanish hospitals — **used by 100+ professionals in 10+ hospitals**. Automatic assignment, weighted fairness, algorithmic transparency, and a shift-swap marketplace | `React` `TypeScript` `Supabase` `Playwright` `PWA` |
 | **[VortexArenaAI · vortexarenaai.com](https://vortexarenaai.com)** | Gamified platform to learn AI as an RPG — 58 missions across 4 worlds, an AI Coach that grades free-text answers, XP and levels, global ranking, and verifiable certificates. Server-side scoring so answers never leak to the client | `React` `TypeScript` `Supabase` `LLM` `PWA` |
 | **[CazaRelojes · cazarelojes.com](https://cazarelojes.com)** | Watch-buying assistant for the Spanish market — you declare a purchase mission (reference, target price, conditions) and it alerts on Telegram with the **real landed cost**: customs, shipping and pending servicing, never the listing price | `Python` `Next.js` `Supabase` `GitHub Actions` `Telegram` |
-| **[ai-testing-lab](https://github.com/gonzaloMorenoc/ai-testing-lab)** | pytest lab for testing LLMs: RAG eval, red teaming, guardrails, drift monitoring — 14 modules, 382 tests, zero API calls needed | `Python` `pytest` `RAG` `LLM-Eval` |
-| **[Mnemo](https://github.com/gonzaloMorenoc/Mnemo)** | QA Continuity AI — turns scattered project knowledge (rules, flows, bugs, tests, CI) into test plans, Playwright automation, and searchable QA memory. 100% local LLMs, zero API cost | `Python` `FastAPI` `RAG` `Ollama` `Next.js` |
+| **[ai-testing-lab](https://github.com/gonzaloMorenoc/ai-testing-lab)** | pytest lab for testing LLMs: RAG eval, red teaming, guardrails, drift monitoring — 20 modules, 763 tests, zero API calls needed | `Python` `pytest` `RAG` `LLM-Eval` |
+| **[Mnemo](https://github.com/gonzaloMorenoc/Mnemo)** | QA Continuity AI — keeps each project's QA knowledge across handovers: explainable CI failure triage, semantic project memory, and test plans and Playwright tests with human review. Swappable LLM (OpenAI-compatible, Anthropic, Ollama) | `Python` `FastAPI` `RAG` `Next.js` `Supabase` |
 | **[smartVisionQA](https://github.com/gonzaloMorenoc/smartVisionQA)** | Proof-of-concept for automated visual testing using local vision models via Ollama | `Python` `Ollama` `Vision-LLM` |
-| **[IstqbExaminator](https://github.com/gonzaloMorenoc/IstqbExaminator)** | Interactive (unofficial) study tool to prepare the ISTQB® Certified Tester Generative AI Testing (CT-GenAI) certification | `JavaScript` `Web` `ISTQB` |
+| **[IstqbExaminator](https://github.com/gonzaloMorenoc/IstqbExaminator)** | Interactive (unofficial) study tool to prepare the ISTQB® Certified Tester Testing with Generative AI (CT-GenAI) certification | `JavaScript` `Web` `ISTQB` |
 | **[llm-eval-lab](https://github.com/gonzaloMorenoc/llm-eval-lab)** | Testing framework for evaluating LLM chatbot models | `Python` `LLM-Eval` |
 
 ---
