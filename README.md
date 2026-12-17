@@ -14,20 +14,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gonzaloMorenoc/ai-testing-lab"><img src="./assets/ai-testing-lab.webp" width="32%" alt="I. AI Testing Lab repository — microscope"></a>
-  <a href="https://github.com/gonzaloMorenoc/Mnemo"><img src="./assets/mnemo.webp" width="32%" alt="II. Mnemo repository — typewriter"></a>
-  <a href="https://github.com/gonzaloMorenoc/smartVisionQA"><img src="./assets/smartvisionqa.webp" width="32%" alt="III. SmartVisionQA repository — twin-lens camera"></a>
+  <a href="https://github.com/gonzaloMorenoc/ai-testing-lab"><img src="./assets/ai-testing-lab.webp" width="28%" alt="I. AI Testing Lab repository — microscope"></a>
+  <a href="https://github.com/gonzaloMorenoc/Mnemo"><img src="./assets/mnemo.webp" width="28%" alt="II. Mnemo repository — typewriter"></a><br>
+  <a href="https://github.com/gonzaloMorenoc/smartVisionQA"><img src="./assets/smartvisionqa.webp" width="28%" alt="III. SmartVisionQA repository — twin-lens camera"></a>
+  <a href="https://vortexarenaai.com/qa"><img src="./assets/vortexarenaai.webp" width="28%" alt="IV. VortexArenaAI testing simulator — astrolabe"></a>
 </p>
 
 <div align="center">
 <details>
 <summary><em>Can you spot the bug in each print?</em></summary>
 
-<p>Look closely at the microscope, the typewriter and the camera.</p>
+<p>Look closely at the microscope, the typewriter, the camera and the astrolabe.</p>
 
 <p><img src="./assets/ai-testing-lab.webp" width="600" alt="The beetle sits on the microscope stage, just below the objective lens."></p>
 <p><img src="./assets/mnemo.webp" width="600" alt="The beetle is printed on the sheet of paper in the typewriter."></p>
 <p><img src="./assets/smartvisionqa.webp" width="600" alt="The beetle perches above the upper lens, on the left edge of the camera."></p>
+<p><img src="./assets/vortexarenaai.webp" width="600" alt="The beetle clings to the right rim of the astrolabe."></p>
 
 </details>
 </div>
@@ -88,6 +90,19 @@ Here’s a separate run comparing v1 and v3 with the model switched off. The tes
 
 </details>
 
+### IV. Who tests the AI that grades your work?
+
+A nonsense answer scores **90**. Can you get the same grader to reject a correct answer? [Audit the grader in VortexArenaAI](https://vortexarenaai.com/qa/caso-02) and download your findings.
+
+<details>
+<summary>Try a boundary test</summary>
+
+Write a short answer that meets all four criteria. Add a few sentences without changing the substance. Does the score change even though the rubric sets no minimum length?
+
+I built [VortexArenaAI](https://vortexarenaai.com/) to teach AI through interactive missions. The [QA simulator](https://vortexarenaai.com/qa) offers two 10-minute investigations in Spanish. You can try both without an account.
+
+</details>
+
 <p align="center"><img src="./assets/escapement.svg" width="420" alt=""></p>
 
 <a href="https://ai-testing-lab.vercel.app/manual.html"><img align="right" width="106" src="./assets/manual.webp" alt="Cover of Gonzalo Moreno Cominero’s QA handbook"></a>
@@ -99,8 +114,6 @@ I wrote this handbook in Spanish. Start with **Appendix D** for the chatbot inve
 [Get the free PDF](https://ai-testing-lab.vercel.app/manual-qa-ia.pdf) · [Contents](https://ai-testing-lab.vercel.app/manual.html) · 2nd edition · 193 pages
 
 ### Beyond the lab
-
-I built [VortexArenaAI](https://vortexarenaai.com/) to teach AI through interactive missions. Its [AI testing simulator](https://vortexarenaai.com/qa) includes two 10-minute cases in Spanish, both free to try without an account. In the second, a nonsense answer scores 90. [Audit the grader](https://vortexarenaai.com/qa/caso-02) and download your findings.
 
 More than 200 doctors across 10+ hospitals in Spain use [EquiGuardia](https://equiguardia.com/) to schedule on-call shifts.
 
