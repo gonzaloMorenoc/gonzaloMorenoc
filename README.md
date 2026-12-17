@@ -34,7 +34,9 @@
 
 ### I. Would you ship this chatbot?
 
-In my [AI Testing Lab](https://ai-testing-lab.vercel.app/) simulation, a change in tone makes an insurance chatbot invent details about coverage. Its faithfulness score drops from **0.91 to 0.76**. [Which test would stop the release?](https://github.com/gonzaloMorenoc/ai-testing-lab/blob/f143568880fa055fb50d96818d21eef8077b4977/modules/20-end-to-end-case/tests/test_end_to_end_flow.py#L55-L74)
+In this simulation, an insurance chatbot gets a new prompt on 5% of traffic. All **68 tests pass**, but the chatbot invents coverage details. Faithfulness drops from **0.91 to 0.76**. Would you roll back the change?
+
+[Investigate the incident in VortexArena](https://vortexarenaai.com/qa/caso-01) in Spanish, then [inspect the test in AI Testing Lab](https://github.com/gonzaloMorenoc/ai-testing-lab/blob/f143568880fa055fb50d96818d21eef8077b4977/modules/20-end-to-end-case/tests/test_end_to_end_flow.py#L55-L74) that would have blocked the release.
 
 <details>
 <summary>Run five tests without an API key</summary>
@@ -54,16 +56,16 @@ Look for `test_incident_flow_blocks_v3_2`. It passes when the staging check bloc
 
 </details>
 
-### II. Who remembers why that test keeps failing?
+### II. Why did one refund go through twice?
 
-María hands the checkout suite over to Pablo. [Mnemo](https://github.com/gonzaloMorenoc/Mnemo) preserves the failure history and the decisions behind it. Open their [signed handover under *Pruébalo*](https://github.com/gonzaloMorenoc/Mnemo#pru%C3%A9balo) and verify it without an account.
+A network timeout leaves a customer with two €24 refunds. In [Mnemo](https://github.com/gonzaloMorenoc/Mnemo), you take over checkout testing. [Trace the duplicate refund](https://mnemo-beta-one.vercel.app/demo#comercio) through past failures and team decisions, then decide what the next tester needs to know.
+
+All three demos are in Spanish and require no account. You can also investigate [concurrent bank transfers](https://mnemo-beta-one.vercel.app/demo#banca) or [a double insurance deductible](https://mnemo-beta-one.vercel.app/demo#seguros).
 
 <details>
-<summary>What does the signature prove?</summary>
+<summary>What does a signed QA handover prove?</summary>
 
-It lets Pablo check whether the record has changed since María handed it over. It can’t tell him whether she left anything out.
-
-[![Mnemo's home page with the “Verificar un acta” option](./assets/mnemo-demo.webp)](https://mnemo-beta-one.vercel.app/verify)
+Open [María’s handover to Pablo under *Pruébalo*](https://github.com/gonzaloMorenoc/Mnemo#pru%C3%A9balo). The signature lets Pablo check whether the record has changed since Mnemo issued it. It can’t tell him whether María left anything out.
 
 [Open the verifier](https://mnemo-beta-one.vercel.app/verify) · [![Mnemo backend CI](https://github.com/gonzaloMorenoc/Mnemo/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/gonzaloMorenoc/Mnemo/actions/workflows/backend-ci.yml)
 
@@ -92,13 +94,15 @@ Here’s a separate run comparing v1 and v3 with the model switched off. The tes
 
 ### Manual de QA para Sistemas de Inteligencia Artificial
 
-I wrote this handbook in Spanish. Start with **Appendix D** for the full chatbot investigation, or try the **45 questions** in Appendix A before your next QA interview.
+I wrote this handbook in Spanish. Start with **Appendix D** for the chatbot investigation, explore [the 20 lab modules](https://ai-testing-lab.vercel.app/), or try the **45 questions** in Appendix A before your next QA interview.
 
 [Get the free PDF](https://ai-testing-lab.vercel.app/manual-qa-ia.pdf) · [Contents](https://ai-testing-lab.vercel.app/manual.html) · 2nd edition · 193 pages
 
 ### Beyond the lab
 
-More than 200 doctors across 10+ hospitals in Spain use [EquiGuardia](https://equiguardia.com/) to schedule on-call shifts. I also built [VortexArenaAI](https://vortexarenaai.com/) to teach AI through interactive missions.
+I built [VortexArenaAI](https://vortexarenaai.com/) to teach AI through interactive missions. Its [AI testing simulator](https://vortexarenaai.com/qa) includes two 10-minute cases in Spanish, both free to try without an account. In the second, a nonsense answer scores 90. [Audit the grader](https://vortexarenaai.com/qa/caso-02) and download your findings.
+
+More than 200 doctors across 10+ hospitals in Spain use [EquiGuardia](https://equiguardia.com/) to schedule on-call shifts.
 
 The watch movement in the banner is a nod to [CazaRelojes](https://www.cazarelojes.com/). I built it to work out what a watch really costs after shipping, customs and servicing.
 
