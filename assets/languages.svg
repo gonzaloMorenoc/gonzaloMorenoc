@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="87" viewBox="0 0 308 87" role="img">
+  <title>Python · Java · TypeScript</title>
+  <path fill="#052337" d="M0 0H308V87H0Z"/>
+  <g stroke="#cb9e60" stroke-width=".75">
+    <path d="M0 4H308M0 83H308M102 39H108M105 36V42M198 39H204M201 36V42"/>
+  </g>
+  <g fill="#ffeed2" font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle">
+    <g transform="translate(54 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M-4 -1H3Q9 -1 9 -7V-14Q9 -18 0 -18Q-9 -18 -9 -14V-9H0M-9 -9H-13Q-18 -9 -18 0Q-18 9 -12 9H-10V5Q-10 -1 -4 -1"/>
+       <circle fill="#cb9e60" stroke="none" cx="-4.8" cy="-13.3" r="1.45"/><g transform="rotate(180)" stroke="#cb9e60"><path d="M-4 -1H3Q9 -1 9 -7V-14Q9 -18 0 -18Q-9 -18 -9 -14V-9H0M-9 -9H-13Q-18 -9 -18 0Q-18 9 -12 9H-10V5Q-10 -1 -4 -1"/>
+       <circle fill="#cb9e60" stroke="none" cx="-4.8" cy="-13.3" r="1.45"/></g>
+      </g>
+      <text y="36" font-size="15">Python</text>
+    </g>
+    <g transform="translate(153 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M-12 -1Q-12 11 -7 12Q-2 14 6 12Q10 10 10 -1Q1 2 -12 -1ZM10 0Q20 -3 14 5Q12 7 9 7M-16 14Q-3 20 15 14"/>
+       <path d="M-2 -4C-15 -12 7 -14 0 -21M3 -3C-3 -8 3 -9 7 -13" stroke="#cb9e60"/>
+      </g>
+      <text y="36" font-size="15">Java</text>
+    </g>
+    <g transform="translate(252 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M-17 0V-16H16V16H-17V8" stroke="#cb9e60"/>
+       <path d="M-10 -4H-1M-5.5 -4V10M11 -3C8 -6 2 -5 2 -1S11 2 11 7S3 11 1 8" stroke-width="2.8"/>
+      </g>
+      <text y="36" font-size="15">TypeScript</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="87" viewBox="0 0 308 87" role="img">
+  <title>pytest · Playwright · REST Assured</title>
+  <path fill="#052337" d="M0 0H308V87H0Z"/>
+  <g stroke="#cb9e60" stroke-width=".75">
+    <path d="M0 4H308M0 83H308M102 39H108M105 36V42M198 39H204M201 36V42"/>
+  </g>
+  <g fill="#ffeed2" font-family="Georgia, 'Times New Roman', serif" font-size="15" text-anchor="middle">
+    <g transform="translate(54 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M-17 -11H17M-9 -16H9" stroke="#cb9e60"/>
+       <path d="M-12 -5V15M-4 -5V10M4 -5V5M12 -5V1" stroke-width="4.3" stroke-linecap="butt"/>
+      </g>
+      <text y="36" font-size="15">pytest</text>
+    </g>
+    <g transform="translate(153 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <g transform="translate(-8 -4) rotate(12)" stroke="#cb9e60"><path d="M-11 -11Q0 -7 11 -11V1Q10 11 0 15Q-10 11 -11 1ZM-7 -3L-4 -2M3 -2L6 -3M-5 7Q0 3 5 7"/></g>
+       <g transform="translate(8 2) rotate(-13)" fill="#052337"><path d="M-11 -11Q0 -7 11 -11V1Q10 11 0 15Q-10 11 -11 1ZM-7 -2L-4 -3M3 -3L6 -2M-5 5Q0 12 5 5"/></g>
+      </g>
+      <text y="36" font-size="15">Playwright</text>
+    </g>
+    <g transform="translate(252 34)">
+      <g fill="none" stroke="#68d5c9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M-9 -16Q-14 -16 -14 -11V-5Q-14 0 -19 0Q-14 0 -14 5V11Q-14 16 -9 16M9 -16Q14 -16 14 -11V-5Q14 0 19 0Q14 0 14 5V11Q14 16 9 16"/>
+       <path d="M-7 0L-2 5L8 -6" stroke="#cb9e60" stroke-width="2.8"/>
+      </g>
+      <text y="36" font-size="14">REST Assured</text>
+    </g>
+  </g>
+</svg>
